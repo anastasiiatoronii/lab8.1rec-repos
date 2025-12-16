@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Student\\LB8.1rek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0514CCF8-2465-465F-AD1D-D7D0F3B81A8A}|LB8.1rek\\LB8.1rek.vcxproj|D:\\Student\\LB8.1rek\\LB8.1rek\\LB8.1rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0514CCF8-2465-465F-AD1D-D7D0F3B81A8A}|LB8.1rek\\LB8.1rek.vcxproj|solutionrelative:LB8.1rek\\LB8.1rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LB8.1rek.cpp",
+              "DocumentMoniker": "D:\\Student\\LB8.1rek\\LB8.1rek\\LB8.1rek.cpp",
+              "RelativeDocumentMoniker": "LB8.1rek\\LB8.1rek.cpp",
+              "ToolTip": "D:\\Student\\LB8.1rek\\LB8.1rek\\LB8.1rek.cpp",
+              "RelativeToolTip": "LB8.1rek\\LB8.1rek.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-16T11:52:52.629Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
